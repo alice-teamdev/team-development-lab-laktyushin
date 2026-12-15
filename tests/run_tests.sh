@@ -77,10 +77,30 @@ fi
 out=$("$BIN" --version 2>&1)
 rc=$?
 
+
 if [ "$rc" -eq 0 ] && [ "$out" = "myps 1.0.0" ]; then
-    ok "--version: код 0 и строка myps 1.0.0"
+    ok "--version"
 else
     fail "--version: rc=$rc, вывод=$out"
+fi
+
+
+out=$("$BIN" -p 1 --version 2>&1)
+rc=$?
+
+if [ "$rc" -eq 0 ] && [ "$out" = "myps 1.0.0" ]; then
+    ok "-p 1 --version"
+else
+    fail "-p 1 --version: rc=$rc, вывод=$out"
+fi
+
+out=$("$BIN" -s S --version 2>&1)
+rc=$?
+
+if [ "$rc" -eq 0 ] && [ "$out" = "myps 1.0.0" ]; then
+    ok "-s S --version"
+else
+    fail "-s S --version: rc=$rc, вывод=$out"
 fi
 
 echo
