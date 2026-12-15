@@ -213,6 +213,12 @@ int refresh(int target_PID,char *target_status,int tree, int mode)
 
 int main(int args,char *flags[])
 {
+
+    if (args > 1 && strcmp(flags[1], "--version") == 0) {
+        puts("myps 1.0.0");
+        return 0;
+    }
+
     int opt;
     int target_PID = -1;
     char target_status[8] = {0};
