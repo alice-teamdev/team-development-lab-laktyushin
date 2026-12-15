@@ -78,7 +78,7 @@ out=$("$BIN" --version 2>&1)
 rc=$?
 
 
-if [ "$rc" -eq 3 ] && [ "$out" = "myps 1.0.0" ]; then
+if [ "$rc" -eq 0 ] && [ "$out" = "myps 1.0.0" ]; then
     ok "--version"
 else
     fail "--version: rc=$rc, вывод=$out"
