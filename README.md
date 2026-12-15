@@ -35,9 +35,11 @@
 | `-s STATES` | Фильтр по состояниям (например, `-s RS` — Running + Sleeping) |
 | `-t` | Древовидный вывод |
 | `-w SEC` | Обновлять вывод каждые `SEC` секунд до `Ctrl+C` |
+| `--version` | Показать версию программы |
 
 ### Примеры
 
+    ./build/myps --version
     ./build/myps            # все процессы
     ./build/myps -p 1       # только PID 1
     ./build/myps -s Z       # только зомби
