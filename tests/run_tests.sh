@@ -74,6 +74,15 @@ else
     fail "-w: неверный код после SIGINT"
 fi
 
+out=$("$BIN" --version 2>&1)
+rc=$?
+
+if [ "$rc" -eq 0 ] && [ "$out" = "myps 1.0.0" ]; then
+    ok "--version: код 0 и строка myps 1.0.0"
+else
+    fail "--version: rc=$rc, вывод=$out"
+fi
+
 echo
 echo "Пройдено: $PASS, провалено: $FAIL"
 if [ "$FAIL" -eq 0 ]; then
