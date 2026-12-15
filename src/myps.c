@@ -4,6 +4,7 @@
 #include <dirent.h>
 #include <unistd.h>
 #include <signal.h>
+#include <getopt.h>
 
 int width = 0;
 int name_w = 4;
@@ -213,16 +214,25 @@ int refresh(int target_PID,char *target_status,int tree, int mode)
 
 int main(int args,char *flags[])
 {
+
     int opt;
     int target_PID = -1;
     char target_status[8] = {0};
     int tree = 0;
     int time = 0;
+
+    static struct option long_opts[] = {
+        {"version", no_argument, NULL, 'v'},
+        {0, 0, 0, 0}
+    };
     
-    while((opt = getopt(args,flags,"p:s:w:t")) != -1)
+    while((opt = getopt_long(args, flags, "p:s:w:tv", long_opts, NULL)) != -1)
     {
         switch (opt)
         {
+	case 'v':
+                puts("myps 1.0.0");
+	return 0;
         case 'p':
             target_PID = atoi(optarg);
             break;
