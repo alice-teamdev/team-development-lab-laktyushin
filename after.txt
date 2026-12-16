@@ -1,0 +1,13 @@
+* 9218838 feat: document usage in README
+* 14e4ac0 docs: add editorconfig (#13)
+* aeda95b feat: add tumen suffix to --version (#12)
+* c292bcf feat: add matvey suffix to --version (#11)
+* 8d71ffe Delete .github/workflow directory (#10)
+* 4f22d80 Ci/add workflows (#9)
+* f5ba5d5 test: intentionally break test to verify CI gate (#8)
+* 5d1d758 Ci/add workflows (#7)
+* e07a470 ci: add build-and-test workflow (#6)
+* b0ded17 docs: document version flag (#4)
+* fafa7d4 feat: add --version flag (#3)
+* 42b21c7 docs: add contributing and PR template (#1)
+* 8ff1536 initial project import with myps
