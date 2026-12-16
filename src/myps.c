@@ -65,7 +65,7 @@ int cmd_line(int pid,Process* pr)
     char path[64];
     snprintf(path,sizeof(path),"/proc/%d/cmdline",pid);
     FILE* file = fopen(path,"rb");
-    char buf[61];
+    char buf[128];
     pr->cmd[0] = '\0';
     if(file == NULL)
     {
