@@ -84,3 +84,6 @@
     └── .github/
         ├── workflows/ci.yml
         └── pull_request_template.md
+## USAGE extra
+myps -h — help
+myps -v — version
