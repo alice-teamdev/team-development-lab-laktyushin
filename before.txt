@@ -1,0 +1,50 @@
+* ac6de0a fix typo again
+* d2d6a6a fix typo
+* 528687a wip: add usage header
+* aeda95b feat: add tumen suffix to --version (#12)
+| * 4be75cd fix: clean up version merge conflict
+| *   0dcd8cd merge: resolve conflict in --version message
+| |\  
+| |/  
+|/|   
+* | c292bcf feat: add matvey suffix to --version (#11)
+| * fa70c8e test: update version checks for tumen banner
+| * b059399 feat: add tumen suffix to --version
+|/  
+| * 4fc2800 fix tests
+| * 636cb8d feat: add matvey suffix to --version
+|/  
+* 8d71ffe Delete .github/workflow directory (#10)
+| * a4b81df Delete .github/workflow directory
+|/  
+* 4f22d80 Ci/add workflows (#9)
+| *   1172e06 Merge branch 'main' into ci/add-workflows
+| |\  
+| |/  
+|/|   
+* | f5ba5d5 test: intentionally break test to verify CI gate (#8)
+| * bd177db fix ci.yml
+| * 5ab64c1 fix mistake in name directory
+| * f632b6d ci: add build-and-test workflow
+| | * 9adc22d fix: correct version exit code test
+| | * 52eb43c fix: restore correct expected exit code (3)
+| | * e91f71b test: intentionally break test to verify CI gate
+| |/  
+|/|   
+* | 5d1d758 Ci/add workflows (#7)
+* | e07a470 ci: add build-and-test workflow (#6)
+|/  
+* b0ded17 docs: document version flag (#4)
+| * 115cc4b docs: document -t in usage sections
+| * ec653a5 docs: document version flag
+|/  
+* fafa7d4 feat: add --version flag (#3)
+* 42b21c7 docs: add contributing and PR template (#1)
+| * f91104e fix: handle version flag with other options
+| * ffb861d test: add --version coverage
+| * 55b6097 feat: add --version flag
+|/  
+| * 8fb66f5 Add pull request template for contributions
+| * de4faf6 docs: add contributing and PR template
+|/  
+* 8ff1536 initial project import with myps
