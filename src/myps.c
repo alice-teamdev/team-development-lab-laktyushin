@@ -231,7 +231,9 @@ int main(int args,char *flags[])
         switch (opt)
         {
 	case 'v':
-                puts("myps 1.0.0 (tumen)");
+<<<<<<< HEAD
+                puts("myps 1.0.0 (matvey, tumen)");
+>>>>>>> origin/main
 	return 0;
         case 'p':
             target_PID = atoi(optarg);
